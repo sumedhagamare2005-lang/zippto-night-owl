@@ -53,3 +53,7 @@ The download uses the dataset URL in the brief. Published code uses a flat modul
 Create a new **public** GitHub repository after the brief unlocks and push this project. On Streamlit Community Cloud, select the repository and `app.py` as the entry point, then deploy. Add the resulting public app URL to this README and the submission. The app needs outbound access to the dataset URL on first startup.
 
 The source dataset is downloaded from the URL supplied in the brief. No raw customer-level files or credentials are committed.
+
+## Live dashboard
+
+[Open the deployed Streamlit dashboard](https://sumedhagamare2005-lang-zippto-night-owl-app-u1fzgw.streamlit.app/)
