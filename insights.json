@@ -1,0 +1,78 @@
+{
+  "ledger": {
+    "store_nights": 896.0,
+    "empty_nights": 0.0,
+    "total_cost": 2060800.0
+  },
+  "baseline": [
+    {
+      "band": "Day",
+      "orders": 144383,
+      "gmv": 83063651.18000025,
+      "refunds": 1503782.7499999993,
+      "discounts": 1693106.8199999984,
+      "fees": 2165745.0,
+      "net_revenue": 19736432.55419963,
+      "rider": 5026270.0,
+      "packaging": 1010681.0,
+      "store": 0.0,
+      "contribution": 13699481.554200023,
+      "margin_per_order": 94.8829263431292,
+      "on_time": 0.6658401612378189
+    },
+    {
+      "band": "Night",
+      "orders": 29343,
+      "gmv": 13940154.259999987,
+      "refunds": 378998.2800000001,
+      "discounts": 318078.94000000076,
+      "fees": 339725.0,
+      "net_revenue": 3253201.9488,
+      "rider": 1701894.0,
+      "packaging": 205401.0,
+      "store": 2060799.9999999492,
+      "contribution": -714893.0511999971,
+      "margin_per_order": -24.363325195106057,
+      "on_time": 0.8031216985311659
+    }
+  ],
+  "behaviour": [
+    {
+      "night_user": 0,
+      "customers": 28612,
+      "day_orders_per_user": 3.9683000139801483
+    },
+    {
+      "night_user": 1,
+      "customers": 8968,
+      "day_orders_per_user": 3.4391168599464765
+    }
+  ],
+  "forecast_mae": 89.125,
+  "forecast": [
+    {
+      "week": 9,
+      "forecast": 3570.0,
+      "illustrative_low": 3391.8,
+      "illustrative_high": 3748.2
+    },
+    {
+      "week": 10,
+      "forecast": 3570.0,
+      "illustrative_low": 3391.8,
+      "illustrative_high": 3748.2
+    },
+    {
+      "week": 11,
+      "forecast": 3570.0,
+      "illustrative_low": 3391.8,
+      "illustrative_high": 3748.2
+    },
+    {
+      "week": 12,
+      "forecast": 3570.0,
+      "illustrative_low": 3391.8,
+      "illustrative_high": 3748.2
+    }
+  ]
+}

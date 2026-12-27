@@ -1,0 +1,14 @@
+issue,rows,treatment
+Raw input,340249,All source rows
+UTC timestamps,102224,Convert Z timestamps to Asia/Kolkata
+IST timestamps,238025,Localize unzoned timestamps to Asia/Kolkata
+City spelling or case,102359,Trim and map aliases to canonical city
+Exact duplicate rows,1133,Subset of duplicate IDs; additional IDs have alternate source representations
+UTC date changes in IST,10423,Use converted local date for launch and week boundaries
+UTC night classification changes,17710,Use converted local hour for night classification
+Duplicate order IDs,3702,Keep one normalized row per order_id
+After deduplication,336547,Unique IDs including refund and cancelled rows
+Test orders,900,Exclude is_test
+Cancelled orders,8661,Exclude from delivered population
+Refund rows,10005,Link negative GMV to original delivered order using -R suffix
+Clean delivered orders,316981,One row per non-test delivered order

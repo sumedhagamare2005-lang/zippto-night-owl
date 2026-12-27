@@ -1,0 +1,9 @@
+data/raw/
+data/*.zip
+data/*.sqlite*
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.streamlit/secrets.toml
+tmp/
